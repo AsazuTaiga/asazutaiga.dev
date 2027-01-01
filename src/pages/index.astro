@@ -8,7 +8,7 @@ import {
   pickLatestPosts,
 } from '../lib/posts';
 
-const entries = await getCollection('posts');
+const entries = await getCollection('posts', ({ data }) => !data.draft);
 const latestPosts = pickLatestPosts(entries.map(fromContentEntry));
 ---
 
