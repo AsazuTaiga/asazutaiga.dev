@@ -2,6 +2,7 @@
 title: "書くことについて"
 createdAt: "2026-07-04"
 archived: false
+draft: false
 ---
 
 

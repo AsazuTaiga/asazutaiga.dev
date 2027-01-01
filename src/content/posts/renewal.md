@@ -2,6 +2,7 @@
 title: "ブログをリニューアルしました"
 createdAt: "2021-07-31"
 archived: true
+draft: false
 ---
 
 # ブログを作りました（N回目）

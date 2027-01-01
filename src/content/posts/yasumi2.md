@@ -2,6 +2,7 @@
 title: "《休むってなんだろう？》という疑問が出ているときは、素直に有休を取得してください"
 createdAt: "2026-06-17"
 archived: false
+draft: false
 ---
 
 自戒：

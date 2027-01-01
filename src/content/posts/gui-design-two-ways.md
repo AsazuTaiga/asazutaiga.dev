@@ -2,6 +2,7 @@
 title: "GUIデザインの2つの方向性"
 createdAt: "2021-11-07"
 archived: true
+draft: false
 ---
 
 # 2つの方向性 ―ユーザビリティ・ファーストとデータモデル・ファースト―

@@ -2,6 +2,7 @@
 title: "2022年を振り返る"
 createdAt: "2023-01-07"
 archived: true
+draft: false
 ---
 
 あけましておめでとうございます。  

@@ -1,6 +1,7 @@
 ---
 title: "ブログを新しくしました"
 createdAt: "2026-04-05"
+draft: false
 ---
 
 Codexに頼んで、ブログを新しくしてもらった。Astro + Bunで、軽めの作りにしている。

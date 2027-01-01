@@ -2,6 +2,7 @@
 title: "休むってなんだろう？「休めた」ってどういう状態だろう？"
 createdAt: "2026-05-24"
 archived: false
+draft: false
 ---
 
 ## 追記（2026/06/17）

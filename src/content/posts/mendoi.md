@@ -2,6 +2,7 @@
 title: "大事かつ面倒なタスクを倒す技術"
 createdAt: "2026-05-12"
 archived: false
+draft: false
 ---
 
 結局こういうのが一番大事じゃないですか？　と思って書く。

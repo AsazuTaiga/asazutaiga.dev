@@ -2,6 +2,7 @@
 title: "なぜ「自炊してて偉い」に抵抗したいか"
 createdAt: "2026-08-14"
 archived: false
+draft: false
 ---
 
 
