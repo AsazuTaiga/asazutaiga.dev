@@ -40,6 +40,11 @@ collections:
         widget: boolean
         default: false
         required: false
+      - label: 下書き
+        name: draft
+        widget: boolean
+        default: false
+        required: false
       - label: 本文
         name: body
         widget: markdown
@@ -69,6 +74,11 @@ collections:
         time_format: false
       - label: アーカイブ
         name: archived
+        widget: boolean
+        default: false
+        required: false
+      - label: 下書き
+        name: draft
         widget: boolean
         default: false
         required: false
