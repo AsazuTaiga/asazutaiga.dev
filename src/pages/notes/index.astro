@@ -8,7 +8,7 @@ import {
   groupPostsByYear,
 } from '../../lib/posts';
 
-const entries = await getCollection('posts');
+const entries = await getCollection('posts', ({ data }) => !data.draft);
 const grouped = groupPostsByYear(entries.map(fromContentEntry));
 ---
 
