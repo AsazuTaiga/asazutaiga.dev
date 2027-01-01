@@ -2,7 +2,7 @@
 title: 2026年のベストバイ（購入したもののうち最も良かったもののうちのひとつであるものたち）です
 createdAt: 2027-01-01
 archived: false
-draft: true
+draft: false
 ---
 
 あけましておめでとうございます。AsazuTigaです。
