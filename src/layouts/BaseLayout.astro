@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Analytics from '@vercel/analytics/astro';
 
 interface Props {
   title?: string;
@@ -68,5 +69,6 @@ const ogImageUrl = ogImage ? new URL(ogImage, site).toString() : undefined;
         </a>
       </nav>
     </footer>
+    <Analytics />
   </body>
 </html>
