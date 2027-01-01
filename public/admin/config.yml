@@ -1,0 +1,45 @@
+backend:
+  name: github
+  repo: AsazuTaiga/asazutaiga.dev
+  branch: main
+
+locale: ja
+
+# 画像は当面これまで通り S3 フロー (scripts/media.ts) を使う。
+# CMS から画像を上げる場合の置き場として public/uploads を用意だけしておく。
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: posts
+    label: 記事
+    label_singular: 記事
+    folder: src/content/posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{slug}}"
+    summary: "{{createdAt}} — {{title}}"
+    sortable_fields:
+      fields: [createdAt, title]
+      default:
+        field: createdAt
+        direction: Descending
+    fields:
+      - label: タイトル
+        name: title
+        widget: string
+      - label: 作成日
+        name: createdAt
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+      - label: アーカイブ
+        name: archived
+        widget: boolean
+        default: false
+        required: false
+      - label: 本文
+        name: body
+        widget: markdown
