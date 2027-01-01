@@ -236,6 +236,21 @@ h1 {
   margin: 1.5rem auto;
 }
 
+.article figure {
+  margin: 1.5rem 0;
+}
+
+.article figure img {
+  margin: 0 auto;
+}
+
+.article figcaption {
+  margin-top: 0.45rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
 .article :is(ul, ol) {
   padding-inline-start: 1.5rem;
 }
