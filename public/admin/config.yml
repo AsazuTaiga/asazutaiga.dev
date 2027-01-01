@@ -43,3 +43,35 @@ collections:
       - label: 本文
         name: body
         widget: markdown
+  - name: posts_mdx
+    label: 記事（MDX）
+    label_singular: 記事（MDX）
+    folder: src/content/posts
+    create: false
+    extension: mdx
+    format: frontmatter
+    slug: "{{slug}}"
+    summary: "{{createdAt}} — {{title}}"
+    sortable_fields:
+      fields: [createdAt, title]
+      default:
+        field: createdAt
+        direction: Descending
+    fields:
+      - label: タイトル
+        name: title
+        widget: string
+      - label: 作成日
+        name: createdAt
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+      - label: アーカイブ
+        name: archived
+        widget: boolean
+        default: false
+        required: false
+      - label: 本文
+        name: body
+        widget: markdown
