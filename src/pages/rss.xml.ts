@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { fromContentEntry, getExcerpt, sortPostsByCreatedAtDesc } from '../lib/posts';
 
 export async function GET(context: { site?: URL }) {
-  const entries = await getCollection('posts');
+  const entries = await getCollection('posts', ({ data }) => !data.draft);
   const posts = sortPostsByCreatedAtDesc(entries.map(fromContentEntry));
 
   return rss({
