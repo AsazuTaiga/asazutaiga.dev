@@ -89,6 +89,20 @@ draft: true
 
 すかぢが、資産として所有しておくとよさそうだと言っていました。まだ最初の方しか遊んでません。すばひびが面白かったので、楽しみです。
 
+### ファッション
+
+**Reebok x atmos x GHOST IN THE SHELL INSTAPUMP FURY 94 BLACK**（¥29,700 / 1月30日、攻殻機動隊展 会場ショップ）
+
+<figure><img src="/uploads/2351.jpg" alt=""><figcaption>¥29,700</figcaption></figure>
+
+（ここに一言）
+
+**adidas Taekwondo Mei（ブラック/28.0cm）**（¥7,150 / 4月12日、ZOZOTOWN）
+
+<figure><img src="/uploads/3938.jpg" alt=""><figcaption>¥7,150</figcaption></figure>
+
+（ここに一言）
+
 ### 本
 
 いっぱいあるので、ざざざっと書きます。これもうベストバイとかじゃない気がしてきました。コンテンツ編を別途やるべきなのかも。
@@ -127,20 +141,6 @@ draft: true
 （ここに一言）
 
 **リルケ『マルテの手記』（新潮文庫、大山定一訳）**（¥737 / 11月21日）
-（ここに一言）
-
-### ファッション
-
-**Reebok x atmos x GHOST IN THE SHELL INSTAPUMP FURY 94 BLACK**（¥29,700 / 1月30日、攻殻機動隊展 会場ショップ）
-
-<figure><img src="/uploads/2351.jpg" alt=""><figcaption>¥29,700</figcaption></figure>
-
-（ここに一言）
-
-**adidas Taekwondo Mei（ブラック/28.0cm）**（¥7,150 / 4月12日、ZOZOTOWN）
-
-<figure><img src="/uploads/3938.jpg" alt=""><figcaption>¥7,150</figcaption></figure>
-
 （ここに一言）
 
 ## おわりに
