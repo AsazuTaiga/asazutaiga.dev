@@ -132,9 +132,15 @@ draft: true
 ### ファッション
 
 **Reebok x atmos x GHOST IN THE SHELL INSTAPUMP FURY 94 BLACK**（¥29,700 / 1月30日、攻殻機動隊展 会場ショップ）
+
+<figure><img src="/uploads/2351.jpg" alt=""><figcaption>¥29,700</figcaption></figure>
+
 （ここに一言）
 
 **adidas Taekwondo Mei（ブラック/28.0cm）**（¥7,150 / 4月12日、ZOZOTOWN）
+
+<figure><img src="/uploads/3938.jpg" alt=""><figcaption>¥7,150</figcaption></figure>
+
 （ここに一言）
 
 ## おわりに
