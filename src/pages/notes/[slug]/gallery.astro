@@ -7,7 +7,7 @@ import type { GalleryPhoto } from '../../../lib/gallery';
 
 export async function getStaticPaths() {
   const manifests = import.meta.glob<{ default: GalleryPhoto[] }>('../../../data/galleries/*.json', { eager: true });
-  const posts = await getCollection('posts');
+  const posts = await getCollection('posts', ({ data }) => !data.draft);
   return posts.flatMap((post) => {
     const photos = manifests[`../../../data/galleries/${post.id}.json`]?.default;
     return photos?.length ? [{ params: { slug: post.id }, props: { post, photos } }] : [];
